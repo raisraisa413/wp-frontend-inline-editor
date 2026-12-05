@@ -80,11 +80,11 @@ class WFIE_Admin_Settings {
         $def_content_sel = '.ppb-article-body, .bk-page-wrapper, .entry-content, .post-content, main article, main, .bk-content-wrap';
         ?>
         <style id="wfie-sc-fallback-css">
-            .wfie-sc-wrap { --shadcn-primary:#0D3B22; --shadcn-card:#ffffff; --shadcn-foreground:#09090b; --shadcn-muted:#f4f4f5; --shadcn-muted-foreground:#71717a; --shadcn-border:#e4e4e7; --shadcn-input:#e4e4e7; --shadcn-radius:10px; --shadcn-radius-sm:6px; max-width:900px; margin:20px auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; color:var(--shadcn-foreground); }
-            .wfie-sc-wrap .ppb-sc-page-header { background:linear-gradient(135deg,#0D3B22 0%,#185333 100%); color:#fff; border-radius:14px; padding:22px 26px; margin-bottom:20px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; }
-            .wfie-sc-wrap .ppb-sc-page-kicker { display:inline-block; background:rgba(245,184,46,0.18); color:#F5B82E; border:1px solid rgba(245,184,46,0.4); border-radius:999px; padding:3px 10px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; margin-bottom:8px; }
-            .wfie-sc-wrap .ppb-sc-page-title { margin:0 0 6px; color:#fff; font-size:22px; font-weight:800; line-height:1.25; }
-            .wfie-sc-wrap .ppb-sc-page-desc { margin:0; color:rgba(255,255,255,0.86); font-size:13.5px; line-height:1.5; }
+            .wfie-sc-wrap { --shadcn-primary:#0D3B22; --shadcn-card:#ffffff; --shadcn-foreground:#09090b; --shadcn-muted:#f4f4f5; --shadcn-muted-foreground:#71717a; --shadcn-border:#e4e4e7; --shadcn-input:#e4e4e7; --shadcn-radius:10px; --shadcn-radius-sm:6px; --shadcn-shadow-sm:0 1px 2px 0 rgba(0,0,0,0.05); max-width:900px; margin:20px auto; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; color:var(--shadcn-foreground); }
+            .wfie-sc-wrap .ppb-sc-page-header { background:var(--shadcn-card); border:1px solid var(--shadcn-border); border-radius:var(--shadcn-radius); padding:20px 24px; margin-bottom:18px; box-shadow:var(--shadcn-shadow-sm); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:14px; }
+            .wfie-sc-wrap .ppb-sc-page-kicker { display:inline-flex; align-items:center; gap:6px; background:var(--shadcn-muted); color:var(--shadcn-primary); border:1px solid var(--shadcn-border); border-radius:9999px; padding:2px 10px; font-size:11px; font-weight:600; margin-bottom:8px; }
+            .wfie-sc-wrap .ppb-sc-page-title { margin:0 0 6px; color:var(--shadcn-foreground); font-size:22px; font-weight:700; line-height:1.25; letter-spacing:-0.02em; }
+            .wfie-sc-wrap .ppb-sc-page-desc { margin:0; color:var(--shadcn-muted-foreground); font-size:13px; line-height:1.5; }
             .wfie-sc-wrap .ppb-sc-card { background:var(--shadcn-card); border:1px solid var(--shadcn-border); border-radius:var(--shadcn-radius); overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,0.04); }
             .wfie-sc-wrap .ppb-sc-card-header { padding:18px 22px; border-bottom:1px solid var(--shadcn-border); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
             .wfie-sc-wrap .ppb-sc-card-title { margin:0 0 4px; font-size:16px; font-weight:700; }
